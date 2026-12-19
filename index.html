@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gokul Chhabra · SEBI Registered RA — Stock Market Education</title>
+
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Load Inter Font from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Base typography & soft cool off-white background */
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #F7F9FC;
+      color: #0F172A;
+      margin: 0;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Profile Avatar Ring & Soft Drop Shadow */
+    .profile-avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 9999px;
+      border: 4px solid #FFFFFF;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+      overflow: hidden;
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    }
+
+    /* Verified Badge Pill */
+    .verified-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #EBF3FF;
+      border: 1px solid #DBEAFE;
+      color: #1E3A8A;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 999px;
+      line-height: 1.25;
+    }
+
+    /* Primary CTA Button */
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 440px;
+      height: 60px;
+      border-radius: 14px;
+      background-color: #1D4ED8;
+      color: #FFFFFF;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      box-shadow: 0 12px 24px -6px rgba(29, 78, 216, 0.45);
+      transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #1E40AF;
+      transform: translateY(-2px);
+      box-shadow: 0 16px 28px -6px rgba(29, 78, 216, 0.52);
+    }
+
+    .cta-button:active {
+      transform: translateY(0);
+    }
+
+    /* What You Will Get Card */
+    .benefits-card {
+      background-color: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+      max-width: 460px;
+      width: 100%;
+      overflow: hidden;
+      text-align: left;
+    }
+
+    /* Subtle entrance animation */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    .delay-1 { animation-delay: 0.08s; }
+    .delay-2 { animation-delay: 0.16s; }
+    .delay-3 { animation-delay: 0.24s; }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+
+  <!-- 1. Top Header Bar -->
+  <header class="w-full bg-white border-b border-[#E2E8F0] py-3.5 px-4 text-center sticky top-0 z-10">
+    <p class="text-[12px] font-bold tracking-[0.08em] text-[#475569] uppercase m-0">
+      Gokul Chhabra · SEBI Registered RA
+    </p>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 w-full flex flex-col items-center px-5 sm:px-6 pt-10 sm:pt-12 pb-16">
+
+    <!-- 2. Hero Section -->
+    <section class="w-full max-w-[560px] flex flex-col items-center text-center">
+
+      <!-- Circular Profile Avatar -->
+      <div class="profile-avatar animate-fade-up mb-4">
+        <!--
+          TO USE YOUR REAL PHOTO:
+          Replace the inline <svg> below with:
+          <img src="YOUR_PHOTO_URL_HERE" alt="Gokul Chhabra" class="w-full h-full object-cover object-top" />
+        -->
+        <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gokul Chhabra portrait placeholder">
+          <defs>
+            <radialGradient id="studioBg" cx="50%" cy="38%" r="65%">
+              <stop offset="0%" stop-color="#334155" />
+              <stop offset="65%" stop-color="#111827" />
+              <stop offset="100%" stop-color="#090D16" />
+            </radialGradient>
+            <linearGradient id="blazerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#F1F5F9" />
+              <stop offset="100%" stop-color="#CBD5E1" />
+            </linearGradient>
+            <linearGradient id="skinGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#E6B89C" />
+              <stop offset="100%" stop-color="#C68E6B" />
+            </linearGradient>
+          </defs>
+
+          <!-- Studio background -->
+          <rect width="120" height="120" fill="url(#studioBg)" />
+
+          <!-- Subtle desk surface -->
+          <rect x="0" y="102" width="120" height="18" fill="#1F1612" opacity="0.85" />
+
+          <!-- Shoulders / Light Grey Blazer -->
+          <path d="M18 112 C20 82, 38 72, 60 72 C82 72, 100 82, 102 112 Z" fill="url(#blazerGrad)" />
+          <!-- Black Inner Shirt / V-neck -->
+          <path d="M47 73 L60 100 L73 73 Z" fill="#0F172A" />
+          <!-- Blazer Lapels -->
+          <path d="M47 73 L39 98 L54 108 L60 100 Z" fill="#E2E8F0" />
+          <path d="M73 73 L81 98 L66 108 L60 100 Z" fill="#E2E8F0" />
+
+          <!-- Neck -->
+          <rect x="52" y="59" width="16" height="16" rx="6" fill="#C68E6B" />
+
+          <!-- Head -->
+          <ellipse cx="60" cy="44" rx="16.5" ry="20" fill="url(#skinGrad)" />
+          <!-- Ears -->
+          <ellipse cx="43.5" cy="46" rx="2.8" ry="4.5" fill="#C68E6B" />
+          <ellipse cx="76.5" cy="46" rx="2.8" ry="4.5" fill="#C68E6B" />
+
+          <!-- Subtle eyebrows & warm smile -->
+          <path d="M51 39 Q54.5 37.5 57.5 39" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" />
+          <path d="M62.5 39 Q65.5 37.5 69 39" fill="none" stroke="#334155" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="54.2" cy="43" r="1.4" fill="#1E293B" />
+          <circle cx="65.8" cy="43" r="1.4" fill="#1E293B" />
+          <path d="M54 53 Q60 58 66 53" fill="none" stroke="#7C4D35" stroke-width="1.6" stroke-linecap="round" />
+
+          <!-- Folded hands on desk -->
+          <ellipse cx="60" cy="102" rx="14" ry="5.5" fill="#D4A383" />
+        </svg>
+      </div>
+
+      <!-- Name -->
+      <h2 class="animate-fade-up delay-1 text-[20px] font-bold text-[#0F172A] tracking-[-0.01em] leading-snug mb-2.5">
+        Gokul Chhabra
+      </h2>
+
+      <!-- Verified Badge Pill -->
+      <div class="animate-fade-up delay-1 mb-6">
+        <span class="verified-pill">
+          <!-- Crisp Blue Checkmark Icon -->
+          <svg class="w-3.5 h-3.5 shrink-0 text-[#1D4ED8]" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16.25 5.5L8.25 13.75L4 9.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>SEBI Registered Research Analyst</span>
+        </span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1
+        class="animate-fade-up delay-2 font-extrabold text-[#0F172A] tracking-[-0.03em] leading-[1.15] mb-4"
+        style="font-size: clamp(28px, 6vw, 40px);"
+      >
+        Learn how the stock<br class="hidden sm:inline" /> market works.
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="animate-fade-up delay-2 text-[16px] text-[#475569] leading-[1.55] max-w-[420px] mb-8">
+        Free market education in simple language. No jargon, no hype.
+      </p>
+
+      <!-- Primary CTA Button -->
+      <div class="animate-fade-up delay-3 w-full flex flex-col items-center">
+        <a
+          href="https://t.me/+1GKFDj59YH43ODA9"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cta-button"
+        >
+          <!-- Circular White Telegram Paper-Plane Icon -->
+          <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-white text-[#1D4ED8] shrink-0">
+            <svg class="w-3.5 h-3.5 -ml-[1px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M21.944 4.252a1.25 1.25 0 0 0-1.36-.187L2.68 11.49a1.25 1.25 0 0 0 .104 2.345l4.41 1.38 1.72 5.44a1.25 1.25 0 0 0 2.09.497l2.58-2.61 4.66 3.43a1.25 1.25 0 0 0 1.96-.76l2.9-15.46a1.25 1.25 0 0 0-1.16-1.5zm-4.12 3.74-7.68 6.96a.75.75 0 0 0-.22.39l-.58 2.81-1.08-3.42a.75.75 0 0 1 .33-.87l9.23-5.87z" />
+            </svg>
+          </span>
+          <span>JOIN FREE ON TELEGRAM</span>
+        </a>
+
+        <!-- Trust Micro-copy -->
+        <p class="mt-3.5 text-[13px] font-medium text-[#64748B]">
+          Free to join · No spam · Leave anytime
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. What You Will Get Section -->
+    <section class="w-full max-w-[460px] flex flex-col items-center mt-11 sm:mt-12 animate-fade-up delay-3">
+      <h3 class="text-[12px] font-semibold tracking-[0.1em] text-[#64748B] uppercase text-center mb-4">
+        What You Will Get
+      </h3>
+
+      <div class="benefits-card">
+        <!-- Row 1: Daily market summary -->
+        <div class="flex items-start gap-3.5 p-5 border-b border-[#F1F5F9]">
+          <div class="w-9 h-9 rounded-lg bg-[#F1F5F9] flex items-center justify-center shrink-0 text-[18px] leading-none" aria-hidden="true">
+            <!-- Newspaper SVG Icon -->
+            <svg class="w-5 h-5 text-[#475569]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" />
+              <path d="M18 14h-8" />
+              <path d="M15 18h-5" />
+              <path d="M10 6h8v4h-8V6Z" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-[15px] font-bold text-[#0F172A] leading-snug mb-1">
+              Daily market summary
+            </h4>
+            <p class="text-[14px] text-[#475569] leading-[1.5]">
+              A short, plain-language note on what moved the market and why.
+            </p>
+          </div>
+        </div>
+
+        <!-- Row 2: Charts and risk basics -->
+        <div class="flex items-start gap-3.5 p-5">
+          <div class="w-9 h-9 rounded-lg bg-[#F1F5F9] flex items-center justify-center shrink-0" aria-hidden="true">
+            <!-- Color Bar Chart SVG Icon -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="12" width="4" height="8" rx="1" fill="#16A34A" />
+              <rect x="10" y="8" width="4" height="12" rx="1" fill="#DC2626" />
+              <rect x="16" y="4" width="4" height="16" rx="1" fill="#2563EB" />
+            </svg>
+          </div>
+          <div>
+            <h4 class="text-[15px] font-bold text-[#0F172A] leading-snug mb-1">
+              Charts and risk basics
+            </h4>
+            <p class="text-[14px] text-[#475569] leading-[1.5]">
+              How to read charts and why protecting your capital comes first.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
